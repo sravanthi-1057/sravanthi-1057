@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:090014,30:301060,70:5B21B6,100:312E81&text=SRAVANTHI&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20AI%2FML%20ENGINEER&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:090014,30:301060,70:5B21B6,100:312E81&text=SRAVANTHI KALAVAKUNTA&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20AI%2FML%20ENGINEER&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Aspiring+Software+Engineer;AI+%26+Machine+Learning+Enthusiast;Building+Intelligent+LLM+Applications;Exploring+RAG+%26+Agentic+AI;Turning+Complex+Problems+Into+Scalable+Solutions" alt="Typing SVG"/>
@@ -40,7 +40,7 @@
 
 ---
 
-## 01. About Me
+## About Me
 
 I'm **Kalavakunta Tiru Naga Sai Lakshmi Sravanthi**, an aspiring Software Engineer and AI/ML enthusiast pursuing a B.Tech in Information Technology at **Shri Vishnu Engineering College for Women**, with a CGPA of **9.44/10**.
 
@@ -68,7 +68,7 @@ I believe in combining strong computer science fundamentals with practical engin
 
 ---
 
-## 02. Tech Stack
+## Tech Stack
 
 ### Languages & Core Computer Science
 
@@ -117,7 +117,7 @@ I believe in combining strong computer science fundamentals with practical engin
 
 ---
 
-## 03. AI / ML Expertise
+## AI / ML Expertise
 
 | Domain | Proficiency | Technical Expertise |
 |:---|:---:|:---|
@@ -134,7 +134,7 @@ I believe in combining strong computer science fundamentals with practical engin
 
 ---
 
-## 04. Featured Projects
+## Featured Projects
 
 ### 01. DocuMind — AI-Powered Document Intelligence
 
@@ -236,41 +236,7 @@ A centralized workshop discovery platform that enables organizers to publish wor
 
 ---
 
-## 05. Education & Experience
-
-### Education
-
-**Shri Vishnu Engineering College for Women**
-
-B.Tech — Information Technology
-
-| Attribute | Details |
-|:---|:---|
-| Duration | 2024 – 2028 |
-| CGPA | 9.44 / 10 |
-| Specialization | Information Technology |
-| Focus | Software Engineering, AI/ML and Computer Science |
-
-### Professional Experience
-
-**Aspiring Software Engineer | Engineering Projects**
-
-*Academic & Independent Project Development*
-
-- Developed AI-powered applications using Python and modern LLM frameworks.
-- Designed retrieval pipelines and semantic search workflows.
-- Built web applications using Django, PostgreSQL and REST APIs.
-- Applied data structures, algorithms and object-oriented programming concepts.
-- Explored AI-based recommendations and intelligent application development.
-
-**Core Skills:** Python · Java · DSA · Django · PostgreSQL · LangChain · RAG · LLMs · REST APIs
-
----
-
-
-
-
-## 08. Coding Profiles
+## Coding Profiles
 
 <div align="center">
 
@@ -298,7 +264,7 @@ B.Tech — Information Technology
 
 ---
 
-## 09. GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
@@ -316,27 +282,8 @@ B.Tech — Information Technology
 
 ---
 
-## 10. GitHub Trophies
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=sravanthi-1057&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=4" alt="GitHub trophies" width="100%"/>
-
-</div>
-
----
-
-## 11. Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sravanthi-1057&bg_color=0D1117&color=A78BFA&line=7C3AED&point=C4B5FD&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity"/>
-
-</div>
-
----
-
-## 12. Contribution Snake
+## Contribution Snake
 
 <div align="center">
 
@@ -349,7 +296,7 @@ B.Tech — Information Technology
 
 
 
-## 13. Current Focus
+## Current Focus
 
 ```yaml
 profile:
