@@ -20,7 +20,8 @@
 
 <br/><br/>
 </div>
----
+
+
 
 ## ABOUT ME
 
@@ -28,7 +29,6 @@ Hii...👋
 
 I'm **Sravanthi Kalavakunta**, an aspiring Software Engineer passionate about Artificial Intelligence and Full Stack Development. Skilled in Python, Java, C, and Web Technologies, while continuously strengthening my problem-solving skills through DSA. I enjoy building AI-powered solutions, exploring emerging technologies, and turning innovative ideas into real-world applications.
 
----
 ## TECH STACK
 
 ### Languages
@@ -65,9 +65,8 @@ I'm **Sravanthi Kalavakunta**, an aspiring Software Engineer passionate about Ar
 &#x20; <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark">
 </p>
 
----
 
-## 🚀 PROJECTS
+##  PROJECTS
 
 <table>
 <tr>
@@ -102,6 +101,7 @@ A web-based platform that helps users discover relevant government schemes and s
 A centralized workshop discovery platform that connects users with learning opportunities aligned with their interests.
 
 **Tech Stack:**
+
 `HTML5` `CSS3` `JavaScript` `AI Recommendations`
 
 </td> <td width="50%" valign="top">
@@ -117,7 +117,6 @@ An enterprise-grade Agentic AI-powered Facility Operations platform integrating 
 </td> </tr> </table>
 
 
----
 
 ## CODING PROFILES
 
@@ -141,7 +140,6 @@ An enterprise-grade Agentic AI-powered Facility Operations platform integrating 
 
 </div>
 
----
 
 ## GITHUB ANALYTICS 
 
@@ -151,7 +149,6 @@ An enterprise-grade Agentic AI-powered Facility Operations platform integrating 
 
 </div>
 
----
 
 
 ## CONTRIBUTION SNAKE
