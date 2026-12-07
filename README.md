@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:090014,30:301060,70:5B21B6,100:312E81&text=SRAVANTHI KALAVAKUNTA&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20AI%2FML%20ENGINEER&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:090014,30:301060,70:5B21B6,100:312E81&text=SRAVANTHI KALAVAKUNTA &fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20AI%2FML%20ENGINEER&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Aspiring+Software+Engineer;AI+%26+Machine+Learning+Enthusiast;Building+Intelligent+LLM+Applications;Exploring+RAG+%26+Agentic+AI;Turning+Complex+Problems+Into+Scalable+Solutions" alt="Typing SVG"/>
@@ -117,22 +117,6 @@ I believe in combining strong computer science fundamentals with practical engin
 
 ---
 
-## AI / ML Expertise
-
-| Domain | Proficiency | Technical Expertise |
-|:---|:---:|:---|
-| Large Language Models | Intermediate | LLM-powered application development and prompt engineering |
-| Agentic AI | Intermediate | Agent fundamentals, tool calling and intelligent workflows |
-| Retrieval-Augmented Generation | Intermediate | Document ingestion, chunking, embeddings and retrieval |
-| Semantic Search | Intermediate | Vector similarity search and contextual retrieval |
-| Vector Databases | Intermediate | FAISS, ChromaDB and Pinecone |
-| NLP | Foundational | Natural language processing concepts and applications |
-| Hugging Face | Intermediate | Transformers, embeddings and AI model experimentation |
-| Multi-Query RAG | Foundational | Retrieval optimization using multiple search queries |
-| Multimodal RAG | Foundational | Exploration of multimodal retrieval approaches |
-| Speech Recognition | Foundational | Speech-based intelligent application concepts |
-
----
 
 ## Featured Projects
 
