@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:090014,30:301060,70:5B21B6,100:312E81&text=SRAVANTHI%20%20KALAVAKUNTA&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20AI%2FML%20ENGINEER&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:090014,30:301060,70:5B21B6,100:312E81&text=SRAVANTHI%20%20KALAVAKUNTA&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20AI%2FML%20ENGINEER%20%7C%20FULL%20STACK%20DEVELOPER&descAlignY=58&descSize=14&animation=fadeIn" width="100%"/>
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Aspiring+Software+Engineer;AI+%26+Machine+Learning+Enthusiast;Building+Intelligent+LLM+Applications;Exploring+RAG+%26+Agentic+AI;Turning+Complex+Problems+Into+Scalable+Solutions" alt="Typing SVG"/>
@@ -27,7 +27,7 @@
 
 Hii...👋
 
-I'm **Sravanthi Kalavakunta**, an aspiring Software Engineer passionate about Artificial Intelligence and Full Stack Development. Skilled in Python, Java, C, and Web Technologies, while continuously strengthening my problem-solving skills through DSA. I enjoy building AI-powered solutions, exploring emerging technologies, and turning innovative ideas into real-world applications.
+I'm **Sravanthi Kalavakunta**, an aspiring Software Engineer passionate about Artificial Intelligence and Full Stack Development. Skilled in Python, Java, C, and Web Technologies, with knowledge of **LLMs, RAG, NLP, and Agentic AI**. I continuously strengthen my problem-solving skills through DSA and enjoy building intelligent AI-powered applications, exploring emerging technologies, and transforming innovative ideas into real-world solutions.
 
 ## TECH STACK
 
