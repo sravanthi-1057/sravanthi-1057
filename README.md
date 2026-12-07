@@ -39,46 +39,61 @@
 
 ## About Me
 
-Hii
+Hii👋
 
 I'm **Sravanthi Kalavakunta**, an aspiring Software Engineer passionate about Artificial Intelligence and Full Stack Development.
+
 Skilled in Python, Java, C, and Web Technologies, while continuously strengthening my problem-solving skills through DSA.
+
 I enjoy building AI-powered solutions, exploring emerging technologies, and turning innovative ideas into real-world applications.
 
 ---
+---
+
 ---
 
 ## Tech Stack
 
 ### Languages & Core Computer Science
 
-\<p> \<img src="[https://skillicons.dev/icons?i=python,java,c&theme=dark](https://skillicons.dev/icons?i=python,java,c\&theme=dark)"/> \</p>
+<p>
+&#x20; <img src="https://skillicons.dev/icons?i=python,java,c&theme=dark" >
+</p>
 
 `Python` `Java` `C` `Data Structures & Algorithms` `OOP` `DBMS`
 
 ### Frontend Development
 
-\<p> \<img src="[https://skillicons.dev/icons?i=html,css,js,ts&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts\&theme=dark)"/> \</p>
+<p>
+&#x20; <img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" >
+</p>
 
 `HTML5` `CSS3` `JavaScript` `TypeScript`
 
 ### Backend & Databases
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=django,fastapi,postgres,mysql&theme=dark](https://skillicons.dev/icons?i=django,fastapi,postgres,mysql\&theme=dark)"/>
-\</p>
+<p>   <img src="https://skillicons.dev/icons?i=django,fastapi,postgres,mysql&theme=dark"> </p>
 
 `Django` `FastAPI` `REST APIs` `PostgreSQL` `MySQL` `FAISS` `ChromaDB` `Pinecone`
 
 ### AI / ML & Intelligent Systems
 
-\<p> \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=langchain\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white](https://img.shields.io/badge/Groq-F55036?style=for-the-badge\&logo=groq\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/FAISS-6D28D9?style=for-the-badge](https://img.shields.io/badge/FAISS-6D28D9?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/RAG-4F46E5?style=for-the-badge](https://img.shields.io/badge/RAG-4F46E5?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Agentic%20AI-7C3AED?style=for-the-badge](https://img.shields.io/badge/Agentic%20AI-7C3AED?style=for-the-badge)"/> \</p>
+<p>
+&#x20; <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" >
+&#x20; <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" >
+&#x20; <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white" >
+&#x20; <img src="https://img.shields.io/badge/FAISS-6D28D9?style=for-the-badge" >
+&#x20; <img src="https://img.shields.io/badge/RAG-4F46E5?style=for-the-badge" >
+&#x20; <img src="https://img.shields.io/badge/Agentic%20AI-7C3AED?style=for-the-badge">
+</p>
 
 `LLMs` `Prompt Engineering` `RAG` `Multi-Query RAG` `Multimodal RAG` `Semantic Search` `Vector Embeddings` `Reranking` `NLP` `Speech Recognition`
 
 ### Cloud, DevOps & Engineering Tools
 
-\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)"/> \</p>
+<p>
+&#x20; <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark">
+</p>
 
 `Git` `GitHub` `VS Code` `API Integration`
 
