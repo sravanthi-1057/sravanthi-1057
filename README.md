@@ -32,9 +32,9 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=6D28D9&label=PROFILE+VIEWS"/>
-<img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge&color=4F46E5&label=FOLLOWERS"/>
-<img src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?style=for-the-badge&color=7C3AED&label=TOTAL+STARS"/>
+<img src="https://komarev.com/ghpvc/?username=sravanthi-1057&style=for-the-badge&color=6D28D9&label=PROFILE+VIEWS"/>
+<img src="https://img.shields.io/github/followers/sravanthi-1057?style=for-the-badge&color=4F46E5&label=FOLLOWERS"/>
+<img src="https://img.shields.io/github/stars/sravanthi-1057?style=for-the-badge&color=7C3AED&label=TOTAL+STARS"/>
 
 </div>
 
@@ -302,13 +302,15 @@ B.Tech — Information Technology
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sravanthi-1057&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github"/>
+<!-- These cards are provided by external services; if one is temporarily unavailable, the rest of the README still works. -->
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=sravanthi-1057&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sravanthi-1057&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github" alt="GitHub stats"/>
+
+<img width="49%" src="https://streak-stats.demolab.com/?user=sravanthi-1057&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA" alt="GitHub contribution streak"/>
 
 <br/><br/>
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sravanthi-1057&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8"/>
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sravanthi-1057&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" alt="Top languages"/>
 
 </div>
 
@@ -318,7 +320,7 @@ B.Tech — Information Technology
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=sravanthi-1057&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=4"/>
+<img src="https://github-profile-trophy.vercel.app/?username=sravanthi-1057&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=4" alt="GitHub trophies" width="100%"/>
 
 </div>
 
@@ -328,7 +330,7 @@ B.Tech — Information Technology
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sravanthi-1057&bg_color=0D1117&color=A78BFA&line=7C3AED&point=C4B5FD&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sravanthi-1057&bg_color=0D1117&color=A78BFA&line=7C3AED&point=C4B5FD&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity"/>
 
 </div>
 
@@ -338,11 +340,16 @@ B.Tech — Information Technology
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sravanthi-1057/sravanthi-1057/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+<!-- This image appears after the GitHub Actions workflow in .github/workflows/snake.yml runs successfully. -->
+<img src="https://raw.githubusercontent.com/sravanthi-1057/sravanthi-1057/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake" width="100%"/>
 
 </div>
 
+> If this image is missing, add the workflow file supplied with this README to `.github/workflows/snake.yml`, then run the **Generate Snake** workflow from the Actions tab.
+
 ---
+
+
 
 ## 13. Current Focus
 
