@@ -60,7 +60,7 @@ I enjoy building AI-powered solutions, exploring emerging technologies, and turn
 &#x20; <img src="https://skillicons.dev/icons?i=python,java,c&theme=dark" >
 </p>
 
-`Python` `Java` `C` `Data Structures & Algorithms` `OOP` `DBMS`
+`Python` `Java` `C` 
 
 ### Frontend Development
 
@@ -74,7 +74,7 @@ I enjoy building AI-powered solutions, exploring emerging technologies, and turn
 
 <p>   <img src="https://skillicons.dev/icons?i=django,fastapi,postgres,mysql&theme=dark"> </p>
 
-`Django` `FastAPI` `REST APIs` `PostgreSQL` `MySQL` `FAISS` `ChromaDB` `Pinecone`
+`Django` `FastAPI`  `PostgreSQL` `MySQL` 
 
 ### AI / ML & Intelligent Systems
 
@@ -87,15 +87,13 @@ I enjoy building AI-powered solutions, exploring emerging technologies, and turn
 &#x20; <img src="https://img.shields.io/badge/Agentic%20AI-7C3AED?style=for-the-badge">
 </p>
 
-`LLMs` `Prompt Engineering` `RAG` `Multi-Query RAG` `Multimodal RAG` `Semantic Search` `Vector Embeddings` `Reranking` `NLP` `Speech Recognition`
-
 ### Cloud, DevOps & Engineering Tools
 
 <p>
 &#x20; <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark">
 </p>
 
-`Git` `GitHub` `VS Code` `API Integration`
+`Git` `GitHub` `VS Code` 
 
 ---
 
@@ -238,7 +236,7 @@ A centralized workshop discovery platform that enables organizers to publish wor
 
 <br/><br/>
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sravanthi-1057&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" alt="Top languages"/>
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sravanthi-1057&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" />
 
 </div>
 
