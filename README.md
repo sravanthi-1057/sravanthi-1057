@@ -9,16 +9,13 @@
 <br/>
 
 <a href="mailto:ksravanthi620@gmail.com">
-<img src="https://img.shields.io/badge/Portfolio-Explore-6D28D9?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/kalavakunta-tiru-naga-sai-lakshmi-sravanthi-a18264416/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:ksravanthi620@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/sravanthi-1057">
-<img src="https://img.shields.io/badge/GitHub-Explore-312E81?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -45,21 +42,16 @@ I enjoy building AI-powered solutions, exploring emerging technologies, and turn
 &#x20; <img src="https://skillicons.dev/icons?i=python,java,c&theme=dark" >
 </p>
 
-`Python` `Java` `C` 
-
 ### Frontend Development
 
 <p>
 &#x20; <img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" >
 </p>
 
-`HTML5` `CSS3` `JavaScript` `TypeScript`
-
 ### Backend & Databases
 
 <p>   <img src="https://skillicons.dev/icons?i=django,fastapi,postgres,mysql&theme=dark"> </p>
 
-`Django` `FastAPI`  `PostgreSQL` `MySQL` 
 
 ### AI / ML & Intelligent Systems
 
@@ -77,8 +69,6 @@ I enjoy building AI-powered solutions, exploring emerging technologies, and turn
 <p>
 &#x20; <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark">
 </p>
-
-`Git` `GitHub` `VS Code` 
 
 ---
 
@@ -187,15 +177,7 @@ An enterprise-grade Agentic AI-powered Facility Operations platform integrating 
 
 <div align="center">
 
-<!-- These cards are provided by external services; if one is temporarily unavailable, the rest of the README still works. -->
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sravanthi-1057&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github"/>
-
 <img width="49%" src="https://streak-stats.demolab.com/?user=sravanthi-1057&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA" />
-
-<br/><br/>
-
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sravanthi-1057&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" />
 
 </div>
 
