@@ -48,10 +48,6 @@ Skilled in Python, Java, C, and Web Technologies, while continuously strengtheni
 I enjoy building AI-powered solutions, exploring emerging technologies, and turning innovative ideas into real-world applications.
 
 ---
----
-
----
-
 ## Tech Stack
 
 ### Languages & Core Computer Science
@@ -108,14 +104,6 @@ I enjoy building AI-powered solutions, exploring emerging technologies, and turn
 
 An LLM-powered document intelligence application that enables context-aware question answering through Retrieval-Augmented Generation (RAG).
 
-**Key Features:**
-
-- Built a RAG-based chatbot.
-- Designed an end-to-end document ingestion pipeline.
-- Implemented document chunking and embedding generation.
-- Integrated semantic search and vector similarity retrieval.
-- Experimented with reranking and retrieval optimization.
-
 **Tech Stack:**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -134,17 +122,8 @@ An LLM-powered document intelligence application that enables context-aware ques
 
 A web-based platform that helps users discover relevant government schemes and services by describing their problems in natural language.
 
-**Key Features:**
-
-- Developed problem-based government service matching.
-- Built REST APIs for application functionality.
-- Integrated user authentication and saved services.
-- Organized eligibility criteria and required documents.
-- Designed a user-friendly interface for service discovery.
 
 **Tech Stack:**
-
-
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
@@ -163,14 +142,6 @@ A web-based platform that helps users discover relevant government schemes and s
 
 A centralized workshop discovery platform that connects users with learning opportunities aligned with their interests.
 
-**Key Features:**
-
-- Developed a centralized workshop discovery experience.
-- Built an organizer module for workshop management.
-- Supported workshop descriptions, duration, pricing and certifications.
-- Designed an AI-powered interest discovery quiz.
-- Implemented interest-based domain and workshop recommendations.
-
 **Tech Stack:**
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -184,14 +155,6 @@ A centralized workshop discovery platform that connects users with learning oppo
 
 An enterprise-grade Agentic AI-powered Facility Operations platform integrating smart building utility telemetry and physical equipment sensors.
 
-**Key Features:**
-
-- Monitors electricity and water consumption.
-- Detects energy wastage using Isolation Forest Machine Learning.
-- Evaluates equipment health and predicts mechanical failures.
-- Generates autonomous operational and maintenance actions.
-- Orchestrates intelligent decisions using LangGraph Multi-Agent Workflows.
-
 **Tech Stack:**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -200,7 +163,6 @@ An enterprise-grade Agentic AI-powered Facility Operations platform integrating 
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Agentic AI](https://img.shields.io/badge/Agentic_AI-7C3AED?style=for-the-badge)
 ![Isolation Forest](https://img.shields.io/badge/Isolation_Forest-059669?style=for-the-badge)
-
 
 
 </td> </tr> </table>
