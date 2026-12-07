@@ -6,29 +6,18 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Aspiring+Software+Engineer;AI+%26+Machine+Learning+Enthusiast;Building+Intelligent+LLM+Applications;Exploring+RAG+%26+Agentic+AI;Turning+Complex+Problems+Into+Scalable+Solutions" alt="Typing SVG"/>
 </a>
 
-
-
 <br/>
-
-<a href="https://www.svecw.edu.in/">
-<img src="https://img.shields.io/badge/B.Tech-Information%20Technology-6D28D9?style=for-the-badge&logo=google-scholar&logoColor=white"/>
-</a>
-<img src="https://img.shields.io/badge/CGPA-9.44%2F10-7C3AED?style=for-the-badge&logo=academia&logoColor=white"/>
-<img src="https://img.shields.io/badge/Graduation-2028-4F46E5?style=for-the-badge&logo=bookstack&logoColor=white"/>
-<img src="https://img.shields.io/badge/Location-Andhra%20Pradesh%2C%20India-312E81?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-
-<br/><br/>
 
 <a href="mailto:ksravanthi620@gmail.com">
 <img src="https://img.shields.io/badge/Portfolio-Explore-6D28D9?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
-<a href="https://www.linkedin.com/">
+<a href="https://www.linkedin.com/in/kalavakunta-tiru-naga-sai-lakshmi-sravanthi-a18264416/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:ksravanthi620@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<a href="https://github.com/">
+<a href="https://github.com/sravanthi-1057">
 <img src="https://img.shields.io/badge/GitHub-Explore-312E81?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -174,19 +163,19 @@ An enterprise-grade Agentic AI-powered Facility Operations platform integrating 
 
 <div align="center">
 
-<a href="https://leetcode.com/">
+<a href="https://leetcode.com/u/ksravanthi157/">
 <img src="https://img.shields.io/badge/LeetCode-Problem%20Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
-<a href="https://www.hackerrank.com/">
+<a href="https://www.hackerrank.com/profile/ksravanthi620">
 <img src="https://img.shields.io/badge/HackerRank-Coding%20Practice-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/>
 </a>
 
-<a href="https://www.codechef.com/">
+<a href="https://www.codechef.com/users/sravanthi_1057">
 <img src="https://img.shields.io/badge/CodeChef-Competitive%20Programming-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
 </a>
 
-<a href="https://smartinterviews.in/">
+<a href="https://smartinterviews.in/profile/sravanthi_157">
 <img src="https://img.shields.io/badge/Smart%20Interviews-DSA%20Practice-6D28D9?style=for-the-badge"/>
 </a>
 
@@ -200,9 +189,9 @@ An enterprise-grade Agentic AI-powered Facility Operations platform integrating 
 
 <!-- These cards are provided by external services; if one is temporarily unavailable, the rest of the README still works. -->
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sravanthi-1057&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github" alt="GitHub stats"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sravanthi-1057&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github"/>
 
-<img width="49%" src="https://streak-stats.demolab.com/?user=sravanthi-1057&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA" alt="GitHub contribution streak"/>
+<img width="49%" src="https://streak-stats.demolab.com/?user=sravanthi-1057&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA" />
 
 <br/><br/>
 
@@ -223,7 +212,6 @@ An enterprise-grade Agentic AI-powered Facility Operations platform integrating 
 </div>
 
 ---
-
 
 
 ## Current Focus
