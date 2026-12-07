@@ -20,18 +20,13 @@
 
 <br/><br/>
 </div>
-
 ---
 
 ## ABOUT ME
 
 Hii...👋
 
-I'm **Sravanthi Kalavakunta**, an aspiring Software Engineer passionate about Artificial Intelligence and Full Stack Development.
-
-Skilled in Python, Java, C, and Web Technologies, while continuously strengthening my problem-solving skills through DSA.
-
-I enjoy building AI-powered solutions, exploring emerging technologies, and turning innovative ideas into real-world applications.
+I'm **Sravanthi Kalavakunta**, an aspiring Software Engineer passionate about Artificial Intelligence and Full Stack Development. Skilled in Python, Java, C, and Web Technologies, while continuously strengthening my problem-solving skills through DSA. I enjoy building AI-powered solutions, exploring emerging technologies, and turning innovative ideas into real-world applications.
 
 ---
 ## TECH STACK
@@ -72,7 +67,6 @@ I enjoy building AI-powered solutions, exploring emerging technologies, and turn
 
 ---
 
-
 ## 🚀 PROJECTS
 
 <table>
@@ -85,14 +79,7 @@ An LLM-powered document intelligence application that enables context-aware ques
 
 **Tech Stack:**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
-![FAISS](https://img.shields.io/badge/FAISS-6D28D9?style=for-the-badge)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B6B?style=for-the-badge)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![RAG](https://img.shields.io/badge/RAG-4F46E5?style=for-the-badge)
-
+`Python` `LangChain` `Groq` `FAISS` `ChromaDB` `Hugging Face` `RAG`
 
 </td>
 <td width="50%" valign="top">
@@ -104,14 +91,7 @@ A web-based platform that helps users discover relevant government schemes and s
 
 **Tech Stack:**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
+`Python` `Django` `PostgreSQL` `REST API` `HTML5` `CSS3` `JavaScript`
 
 </td> </tr>
 
@@ -122,11 +102,7 @@ A web-based platform that helps users discover relevant government schemes and s
 A centralized workshop discovery platform that connects users with learning opportunities aligned with their interests.
 
 **Tech Stack:**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![AI Recommendations](https://img.shields.io/badge/AI_Recommendations-7C3AED?style=for-the-badge)
-
+`HTML5` `CSS3` `JavaScript` `AI Recommendations`
 
 </td> <td width="50%" valign="top">
 
@@ -136,13 +112,7 @@ An enterprise-grade Agentic AI-powered Facility Operations platform integrating 
 
 **Tech Stack:**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF9800?style=for-the-badge)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-7C3AED?style=for-the-badge)
-![Isolation Forest](https://img.shields.io/badge/Isolation_Forest-059669?style=for-the-badge)
-
+`Python` `LangGraph` `Machine Learning` `Scikit-learn` `Agentic AI` `Isolation Forest`
 
 </td> </tr> </table>
 
