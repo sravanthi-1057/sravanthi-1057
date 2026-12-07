@@ -23,9 +23,9 @@
 
 ---
 
-## About Me
+## ABOUT ME
 
-Hii👋
+Hii...👋
 
 I'm **Sravanthi Kalavakunta**, an aspiring Software Engineer passionate about Artificial Intelligence and Full Stack Development.
 
@@ -34,9 +34,9 @@ Skilled in Python, Java, C, and Web Technologies, while continuously strengtheni
 I enjoy building AI-powered solutions, exploring emerging technologies, and turning innovative ideas into real-world applications.
 
 ---
-## Tech Stack
+## TECH STACK
 
-### Languages & Core Computer Science
+### Languages
 
 <p>
 &#x20; <img src="https://skillicons.dev/icons?i=python,java,c&theme=dark" >
@@ -64,7 +64,7 @@ I enjoy building AI-powered solutions, exploring emerging technologies, and turn
 &#x20; <img src="https://img.shields.io/badge/Agentic%20AI-7C3AED?style=for-the-badge">
 </p>
 
-### Cloud, DevOps & Engineering Tools
+### Development Tools & Platforms
 
 <p>
 &#x20; <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark">
@@ -73,7 +73,7 @@ I enjoy building AI-powered solutions, exploring emerging technologies, and turn
 ---
 
 
-## 🚀 Featured Projects
+## 🚀 PROJECTS
 
 <table>
 <tr>
@@ -149,31 +149,31 @@ An enterprise-grade Agentic AI-powered Facility Operations platform integrating 
 
 ---
 
-## Coding Profiles
+## CODING PROFILES
 
 <div align="center">
 
 <a href="https://leetcode.com/u/ksravanthi157/">
-<img src="https://img.shields.io/badge/LeetCode-Problem%20Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
 <a href="https://www.hackerrank.com/profile/ksravanthi620">
-<img src="https://img.shields.io/badge/HackerRank-Coding%20Practice-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/>
+<img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/>
 </a>
 
 <a href="https://www.codechef.com/users/sravanthi_1057">
-<img src="https://img.shields.io/badge/CodeChef-Competitive%20Programming-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
 </a>
 
 <a href="https://smartinterviews.in/profile/sravanthi_157">
-<img src="https://img.shields.io/badge/Smart%20Interviews-DSA%20Practice-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Smart%20Interviews-6D28D9?style=for-the-badge"/>
 </a>
 
 </div>
 
 ---
 
-## GitHub Analytics
+## GITHUB ANALYTICS 
 
 <div align="center">
 
@@ -184,7 +184,7 @@ An enterprise-grade Agentic AI-powered Facility Operations platform integrating 
 ---
 
 
-## Contribution Snake
+## CONTRIBUTION SNAKE
 
 <div align="center">
 
@@ -193,42 +193,4 @@ An enterprise-grade Agentic AI-powered Facility Operations platform integrating 
 
 </div>
 
----
 
-
-## Current Focus
-
-```yaml
-profile:
-  name: "Sravanthi"
-  role: "Aspiring Software Engineer"
-  education: "B.Tech Information Technology"
-
-learning:
-  - Advanced Data Structures & Algorithms
-  - Large Language Models
-  - Agentic AI
-  - Retrieval-Augmented Generation
-  - NLP and Semantic Search
-  - Full Stack Development
-
-building:
-  - AI-powered applications
-  - Intelligent document retrieval systems
-  - Scalable backend applications
-  - AI-based recommendation platforms
-
-exploring:
-  - Advanced RAG architectures
-  - Multi-agent workflows
-  - Vector database optimization
-  - Production-ready AI systems
-  - Software architecture and system design
-
-open_to:
-  - Software Engineering Internships
-  - AI/ML Engineering Opportunities
-  - Open Source Collaboration
-  - Innovative Engineering Projects
-
-philosophy: "Build. Learn. Optimize. Repeat."
