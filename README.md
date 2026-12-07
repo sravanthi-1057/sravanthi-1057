@@ -267,41 +267,8 @@ B.Tech — Information Technology
 
 ---
 
-## 06. Achievements
 
-<div align="center">
 
-| Recognition | Details |
-|:---|:---|
-| Problem Solving | **400+** Data Structures & Algorithms problems solved |
-| Competitive Programming | **100-day** CodeChef coding streak |
-| Academic Excellence | **9.44 / 10 CGPA** |
-| AI Engineering | Developed multiple AI-powered applications |
-| Technical Development | Hands-on experience with RAG and Agentic AI |
-
-</div>
-
----
-
-## 07. Certifications
-
-### Hugging Face
-
-<a href="https://huggingface.co/learn/agents-course">
-<img src="https://img.shields.io/badge/Hugging%20Face-Fundamentals%20of%20Agents-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-</a>
-
-### Infosys Springboard
-
-<img src="https://img.shields.io/badge/Infosys-Introduction%20to%20Natural%20Language%20Processing-007CC3?style=for-the-badge&logo=infosys&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Infosys-Introduction%20to%20Data%20Science-007CC3?style=for-the-badge&logo=infosys&logoColor=white"/>
-
-### Coursera
-
-<img src="https://img.shields.io/badge/Coursera-AI%20for%20App%20Building-0056D2?style=for-the-badge&logo=coursera&logoColor=white"/>
-
----
 
 ## 08. Coding Profiles
 
@@ -351,7 +318,7 @@ B.Tech — Information Technology
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=4"/>
+<img src="https://github-profile-trophy.vercel.app/?username=sravanthi-1057&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=4"/>
 
 </div>
 
@@ -361,7 +328,7 @@ B.Tech — Information Technology
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=A78BFA&line=7C3AED&point=C4B5FD&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sravanthi-1057&bg_color=0D1117&color=A78BFA&line=7C3AED&point=C4B5FD&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
 
 </div>
 
@@ -371,7 +338,7 @@ B.Tech — Information Technology
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/sravanthi-1057/sravanthi-1057/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
 
 </div>
 
