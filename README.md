@@ -345,8 +345,6 @@ B.Tech — Information Technology
 
 </div>
 
-> If this image is missing, add the workflow file supplied with this README to `.github/workflows/snake.yml`, then run the **Generate Snake** workflow from the Actions tab.
-
 ---
 
 
