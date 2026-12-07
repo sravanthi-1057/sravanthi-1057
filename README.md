@@ -98,105 +98,113 @@ I enjoy building AI-powered solutions, exploring emerging technologies, and turn
 ---
 
 
-## Featured Projects
+## 🚀 Featured Projects
 
-### 01. DocuMind — AI-Powered Document Intelligence
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<details>
-<summary><b>Explore Project Details</b></summary>
+<h3>🤖 DocuMind — AI-Powered Document Intelligence</h3>
 
-<br/>
+An LLM-powered document intelligence application that enables context-aware question answering through Retrieval-Augmented Generation (RAG).
 
-**Overview**
+**Key Features:**
 
-An LLM-powered document intelligence application that enables context-aware question answering through Retrieval-Augmented Generation.
-
-**Key Engineering Contributions**
-
-- Built a RAG-based chatbot using Python, LangChain, Groq API, FAISS and ChromaDB.
+- Built a RAG-based chatbot.
 - Designed an end-to-end document ingestion pipeline.
-- Implemented document chunking, embedding generation and semantic retrieval.
-- Integrated vector similarity search for context-aware information retrieval.
-- Applied prompt engineering and tool calling to incorporate external data sources.
-- Experimented with Hugging Face embeddings, chunk sizes, top-k retrieval and reranking to improve answer relevance and reduce hallucinations.
+- Implemented document chunking and embedding generation.
+- Integrated semantic search and vector similarity retrieval.
+- Experimented with reranking and retrieval optimization.
 
-| Attribute | Details |
-|:---|:---|
-| Stack | Python, LangChain, Groq API, FAISS, ChromaDB, Hugging Face |
-| Scale | Document-based AI retrieval application |
-| Performance | Retrieval and relevance optimization |
-| Security | Grounded responses and reduced unsupported answers |
-| Impact | Context-aware document intelligence |
-| Repository | [GitHub](https://github.com/) |
+**Tech Stack:**
 
-**Engineering Focus:** RAG architecture, embedding pipelines, vector similarity search, LLM orchestration and retrieval optimization.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-6D28D9?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B6B?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![RAG](https://img.shields.io/badge/RAG-4F46E5?style=for-the-badge)
 
-</details>
 
-### 02. SAHAY — AI-Powered Government Service Finder
+</td>
+<td width="50%" valign="top">
 
-<details>
-<summary><b>Explore Project Details</b></summary>
+<h3>🏛️ SAHAY — AI-Powered Government Service Finder</h3>
 
-<br/>
+A web-based platform that helps users discover relevant government schemes and services by describing their problems in natural language.
 
-**Overview**
+**Key Features:**
 
-A web-based platform designed to help users discover relevant government schemes and services by describing their problems in natural language.
-
-**Key Engineering Contributions**
-
-- Developed the platform using Python, Django and PostgreSQL.
-- Implemented problem-based government service matching.
+- Developed problem-based government service matching.
 - Built REST APIs for application functionality.
 - Integrated user authentication and saved services.
-- Organized information about eligibility criteria, required documents and application procedures.
-- Designed a user-friendly interface to simplify navigation across government service information.
+- Organized eligibility criteria and required documents.
+- Designed a user-friendly interface for service discovery.
 
-| Attribute | Details |
-|:---|:---|
-| Stack | Python, Django, PostgreSQL, REST APIs |
-| Scale | Government service discovery platform |
-| Performance | Structured problem-based service matching |
-| Security | User authentication |
-| Impact | Simplified access to government scheme information |
-| Repository | [GitHub](https://github.com/) |
+**Tech Stack:**
 
-**Engineering Focus:** Backend development, relational database design, API architecture, authentication and user-centric product engineering.
 
-</details>
 
-### 03. ORBITO — Workshop Discovery & AI-Based Interest Recommendation Platform
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-<details>
-<summary><b>Explore Project Details</b></summary>
 
-<br/>
+</td> </tr>
 
-**Overview**
+<tr> <td width="50%" valign="top">
 
-A centralized workshop discovery platform that enables organizers to publish workshops while helping users discover learning opportunities aligned with their interests.
+<h3>🎯 ORBITO — Workshop Discovery & AI-Based Interest Recommendation Platform</h3>
 
-**Key Engineering Contributions**
+A centralized workshop discovery platform that connects users with learning opportunities aligned with their interests.
+
+**Key Features:**
 
 - Developed a centralized workshop discovery experience.
-- Built an organizer module for workshop submissions and management.
-- Supported workshop descriptions, duration, pricing, learning formats and skill certifications.
+- Built an organizer module for workshop management.
+- Supported workshop descriptions, duration, pricing and certifications.
 - Designed an AI-powered interest discovery quiz.
-- Implemented interest analysis to recommend relevant domains, skills and workshops.
+- Implemented interest-based domain and workshop recommendations.
 
-| Attribute | Details |
-|:---|:---|
-| Stack | AI-based recommendation concepts, Web Technologies |
-| Scale | Workshop discovery and recommendation platform |
-| Performance | Interest-driven workshop discovery |
-| Security | Not specified |
-| Impact | Personalized learning and workshop discovery |
-| Repository | [GitHub](https://github.com/) |
+**Tech Stack:**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![AI Recommendations](https://img.shields.io/badge/AI_Recommendations-7C3AED?style=for-the-badge)
 
-**Engineering Focus:** Product development, recommendation systems, user experience design and intelligent discovery workflows.
 
-</details>
+</td> <td width="50%" valign="top">
+
+<h3>🏢 Agentic Facility Ops — AI-Powered Facility Operations Platform</h3>
+
+An enterprise-grade Agentic AI-powered Facility Operations platform integrating smart building utility telemetry and physical equipment sensors.
+
+**Key Features:**
+
+- Monitors electricity and water consumption.
+- Detects energy wastage using Isolation Forest Machine Learning.
+- Evaluates equipment health and predicts mechanical failures.
+- Generates autonomous operational and maintenance actions.
+- Orchestrates intelligent decisions using LangGraph Multi-Agent Workflows.
+
+**Tech Stack:**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF9800?style=for-the-badge)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-7C3AED?style=for-the-badge)
+![Isolation Forest](https://img.shields.io/badge/Isolation_Forest-059669?style=for-the-badge)
+
+
+
+</td> </tr> </table>
+
 
 ---
 
