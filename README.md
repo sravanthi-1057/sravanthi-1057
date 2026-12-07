@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:090014,30:301060,70:5B21B6,100:312E81&text=SRAVANTHI%20KALAVAKUNTA&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20AI%2FML%20ENGINEER&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:090014,30:301060,70:5B21B6,100:312E81&text=SRAVANTHI%20%20KALAVAKUNTA&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20AI%2FML%20ENGINEER&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Aspiring+Software+Engineer;AI+%26+Machine+Learning+Enthusiast;Building+Intelligent+LLM+Applications;Exploring+RAG+%26+Agentic+AI;Turning+Complex+Problems+Into+Scalable+Solutions" alt="Typing SVG"/>
@@ -44,32 +44,14 @@
 
 ## About Me
 
-I'm **Kalavakunta Tiru Naga Sai Lakshmi Sravanthi**, an aspiring Software Engineer and AI/ML enthusiast pursuing a B.Tech in Information Technology at **Shri Vishnu Engineering College for Women**, with a CGPA of **9.44/10**.
+Hii
+I'm **Sravanthi Kalavakunta**, an aspiring Software Engineer passionate about Artificial Intelligence and Full Stack Development, with a focus on building AI-powered applications and innovative solutions to real-world problems.
 
-I have strong foundations in Python, Java, C, Data Structures & Algorithms, and Object-Oriented Programming, with hands-on experience developing intelligent applications powered by Large Language Models, Retrieval-Augmented Generation (RAG), and Agentic AI workflows.
+I have a foundation in Python, Java, C, and Web Technologies, and I'm continuously strengthening my problem-solving abilities through Data Structures and Algorithms (DSA).
 
-My engineering interests revolve around designing reliable software systems, developing intelligent AI-powered applications, and building technology that solves meaningful real-world problems.
+I enjoy exploring emerging technologies, learning new skills, and transforming ideas into practical applications. I'm open to internship opportunities, collaborative projects, and learning experiences, with a keen interest in contributing to real-world software development and AI-driven innovations.
 
-I believe in combining strong computer science fundamentals with practical engineering, continuous experimentation, and a product-oriented mindset.
-
-**Core Interests**
-- Software Engineering & Problem Solving
-- Artificial Intelligence & Machine Learning
-- Large Language Models & Agentic AI
-- Retrieval-Augmented Generation (RAG)
-- Full Stack Web Development
-- Semantic Search & Vector Databases
-- Scalable Application Development
-
-**Open To**
-- Software Engineering Internships
-- AI/ML Engineering Opportunities
-- Python Development Opportunities
-- Open Source Contributions
-- Collaborative Engineering Projects
-
----
-
+- 
 ## Tech Stack
 
 ### Languages & Core Computer Science
@@ -228,10 +210,6 @@ A centralized workshop discovery platform that enables organizers to publish wor
 
 <a href="https://leetcode.com/">
 <img src="https://img.shields.io/badge/LeetCode-Problem%20Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<a href="https://www.geeksforgeeks.org/">
-<img src="https://img.shields.io/badge/GeeksforGeeks-DSA%20Practice-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
 </a>
 
 <a href="https://www.hackerrank.com/">
